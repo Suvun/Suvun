@@ -2,17 +2,16 @@
 
 I build tools for tasks I keep repeating, write up bugs that took more than one try to fix, and publish math notes you can check with a short program.
 
-### A question you can test
+### Latest research · Finite Notes 03
 
-You have 1,000 keys in reverse order. Each operation sorts up to 20 adjacent keys. How far should you slide the window each time?
+Can swapping two columns flip the sign of Chatterjee’s rank correlation? For ranks **1, 6, 2, 5, 3, 4**, the two scores are −2/7 and 8/35. Their gap of **18/35** is as large as possible for six pairs without ties.
 
-| Stride | Passes | Window sorts |
-| ---: | ---: | ---: |
-| 10 | 99 | 9,801 |
-| **13** | **77** | **5,929** |
-| 14 | 84 | 5,964 |
+[Try the example](https://github.com/Suvun/finite-notes/tree/main/notes/P021) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P021/README.zh-CN.md) · AI-assisted proof draft with offline checks.
 
-The example uses exact sorting and stops each pass when the window reaches the end. [Try all 19 strides](https://github.com/Suvun/finite-notes/tree/main/notes/P017) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P017/README.zh-CN.md)
+### Earlier notes
+
+- [02 · Three regular bipartite graphs](https://github.com/Suvun/finite-notes/tree/main/notes/graphs) · Verify the distances from every vertex.
+- [01 · Sorting with sliding windows](https://github.com/Suvun/finite-notes/tree/main/notes/P017) · Compare 19 strides for 1,000 descending keys.
 
 ### Notes
 
