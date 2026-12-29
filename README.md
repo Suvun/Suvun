@@ -2,14 +2,15 @@
 
 I build tools for tasks I keep repeating, write up bugs that took more than one try to fix, and publish math notes you can check with a short program.
 
-### Latest research · Finite Notes 04
+### Latest research · Finite Notes 05
 
-Pick two numbers from 2 to 437. A shared factor greater than one earns the first player a point. With simultaneous random choices, the first player can guarantee **2/153** in expectation. Why does the reciprocal end in a half?
+Can a stable step make logistic regression bounce between two points? In a one-weight model without regularization or intercept, the guarantee for all full gradient steps with 0 < γ < 2 (step size times curvature at the optimum) depends on the ratio of largest to smallest feature magnitude. With nonzero signed features of both signs, **5** is safe and **6** admits a two-cycle.
 
-[Try the common-factor game](https://github.com/Suvun/finite-notes/tree/main/notes/P022) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P022/README.zh-CN.md) · AI-assisted proof draft with offline checks.
+[Try the six examples](https://github.com/Suvun/finite-notes/tree/main/notes/P004) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P004/README.zh-CN.md) · AI-assisted proof draft with offline checks.
 
 ### Earlier notes
 
+- [04 · The common-factor game](https://github.com/Suvun/finite-notes/tree/main/notes/P022) · Why the guaranteed score for 2 through 437 is 2/153.
 - [03 · Directional rank correlation](https://github.com/Suvun/finite-notes/tree/main/notes/P021) · Swapping columns can change the score by 18/35 for six untied pairs.
 - [02 · Three regular bipartite graphs](https://github.com/Suvun/finite-notes/tree/main/notes/graphs) · Verify the distances from every vertex.
 - [01 · Sorting with sliding windows](https://github.com/Suvun/finite-notes/tree/main/notes/P017) · Compare 19 strides for 1,000 descending keys.
