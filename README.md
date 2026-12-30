@@ -2,14 +2,15 @@
 
 I build tools for tasks I keep repeating, write up bugs that took more than one try to fix, and publish math notes you can check with a short program.
 
-### Latest research · Finite Notes 05
+### Latest research · Finite Notes 06
 
-Can a stable step make logistic regression bounce between two points? In a one-weight model without regularization or intercept, the guarantee for all full gradient steps with 0 < γ < 2 (step size times curvature at the optimum) depends on the ratio of largest to smallest feature magnitude. With nonzero signed features of both signs, **5** is safe and **6** admits a two-cycle.
+How many sweeps does it take to sort 4, 2, 3, 1? Bubble from either end and it takes **three**. Compare both ends before the middle and it takes **two**. If each sweep repeats the same order of all adjacent comparisons, descending input is always among the slowest.
 
-[Try the six examples](https://github.com/Suvun/finite-notes/tree/main/notes/P004) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P004/README.zh-CN.md) · AI-assisted proof draft with offline checks.
+[Try the three orders](https://github.com/Suvun/finite-notes/tree/main/notes/P016) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P016/README.zh-CN.md) · AI-assisted proof draft with offline checks.
 
 ### Earlier notes
 
+- [05 · One-dimensional logistic descent](https://github.com/Suvun/finite-notes/tree/main/notes/P004) · When can a locally stable step cycle?
 - [04 · The common-factor game](https://github.com/Suvun/finite-notes/tree/main/notes/P022) · Why the guaranteed score for 2 through 437 is 2/153.
 - [03 · Directional rank correlation](https://github.com/Suvun/finite-notes/tree/main/notes/P021) · Swapping columns can change the score by 18/35 for six untied pairs.
 - [02 · Three regular bipartite graphs](https://github.com/Suvun/finite-notes/tree/main/notes/graphs) · Verify the distances from every vertex.
