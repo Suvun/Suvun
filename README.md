@@ -2,14 +2,15 @@
 
 I build tools for tasks I keep repeating, write up bugs that took more than one try to fix, and publish math notes you can check with a short program.
 
-### Latest research · Finite Notes 06
+### Latest research · Finite Notes 07
 
-How many sweeps does it take to sort 4, 2, 3, 1? Bubble from either end and it takes **three**. Compare both ends before the middle and it takes **two**. If each sweep repeats the same order of all adjacent comparisons, descending input is always among the slowest.
+Where did the two fives go? The Wang–Zhang map sends 5 + 5 + 1 + 1 + 1 to 7 + 4 + 2. Three subtractions recover the multiplicity **2**. Try the seven steps by hand or check all 8,696 nonempty odd partitions of weight at most 40.
 
-[Try the three orders](https://github.com/Suvun/finite-notes/tree/main/notes/P016) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P016/README.zh-CN.md) · AI-assisted proof draft with offline checks.
+[Trace the map](https://github.com/Suvun/finite-notes/tree/main/notes/P001) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P001/README.zh-CN.md) · AI-assisted proof draft with offline checks.
 
 ### Earlier notes
 
+- [06 · Fixed-order adjacent comparisons](https://github.com/Suvun/finite-notes/tree/main/notes/P016) · Is descending order still a worst case?
 - [05 · One-dimensional logistic descent](https://github.com/Suvun/finite-notes/tree/main/notes/P004) · When can a locally stable step cycle?
 - [04 · The common-factor game](https://github.com/Suvun/finite-notes/tree/main/notes/P022) · Why the guaranteed score for 2 through 437 is 2/153.
 - [03 · Directional rank correlation](https://github.com/Suvun/finite-notes/tree/main/notes/P021) · Swapping columns can change the score by 18/35 for six untied pairs.
