@@ -2,14 +2,15 @@
 
 I build tools for tasks I keep repeating, write up bugs that took more than one try to fix, and publish math notes you can check with a short program.
 
-### Latest research · Finite Notes 07
+### Latest research · Finite Notes 08
 
-Where did the two fives go? The Wang–Zhang map sends 5 + 5 + 1 + 1 + 1 to 7 + 4 + 2. Three subtractions recover the multiplicity **2**. Try the seven steps by hand or check all 8,696 nonempty odd partitions of weight at most 40.
+Can exponential loss vanish while the margin falls short? With four examples and four rules that each miss a different example, choose the least weighted error each round. A 50% larger AdaBoost step drops the limiting normalized minimum margin from **1/2 to 1/3**.
 
-[Trace the map](https://github.com/Suvun/finite-notes/tree/main/notes/P001) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P001/README.zh-CN.md) · AI-assisted proof draft with offline checks.
+[Try four rounds](https://github.com/Suvun/finite-notes/tree/main/notes/P020) · [中文解读](https://github.com/Suvun/finite-notes/blob/main/notes/P020/README.zh-CN.md) · AI-assisted proof draft with offline checks.
 
 ### Earlier notes
 
+- [07 · Odd partitions](https://github.com/Suvun/finite-notes/tree/main/notes/P001) · Recover the number of fives from 7 + 4 + 2.
 - [06 · Fixed-order adjacent comparisons](https://github.com/Suvun/finite-notes/tree/main/notes/P016) · Is descending order still a worst case?
 - [05 · One-dimensional logistic descent](https://github.com/Suvun/finite-notes/tree/main/notes/P004) · When can a locally stable step cycle?
 - [04 · The common-factor game](https://github.com/Suvun/finite-notes/tree/main/notes/P022) · Why the guaranteed score for 2 through 437 is 2/153.
